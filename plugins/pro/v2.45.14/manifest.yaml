@@ -1,0 +1,27 @@
+name: pro
+version: "v2.45.14"
+shortDescription: "CLI plugin for Hasura Pro"
+homepage: https://docs.pro.hasura.io/cli
+hidden: true
+platforms:
+  - uri: "https://storage.googleapis.com/hasura-pro-cdn/hasura-pro-cli-releases-dev/v2.45.14/hasura-pro-linux-amd64.tar.gz"
+    sha256: "6f90b25fdd3101a926007797c0bd91536225b34dbf4395f9ab66fe8466873d28"
+    bin: hasura-pro
+    files:
+      - from: ./hasura-pro-linux-amd64
+        to: hasura-pro
+    selector: linux-amd64
+  - uri: "https://storage.googleapis.com/hasura-pro-cdn/hasura-pro-cli-releases-dev/v2.45.14/hasura-pro-darwin-amd64.tar.gz"
+    sha256: "c0070cdeee2148bdcfb54b85eed4f544e54b37e813b62e182cab9413976e11df"
+    bin: hasura-pro
+    files:
+      - from: ./hasura-pro-darwin-amd64
+        to: hasura-pro
+    selector: darwin-amd64
+  - uri: "https://storage.googleapis.com/hasura-pro-cdn/hasura-pro-cli-releases-dev/v2.45.14/hasura-pro-windows-amd64.zip"
+    sha256: "44b089cbf922a4faecd9cb5470b33d96a7300d7188e73c13b904c30e67029d23"
+    bin: hasura-pro.exe
+    files:
+      - from: ./hasura-pro-windows-amd64.exe
+        to: hasura-pro.exe
+    selector: windows-amd64
