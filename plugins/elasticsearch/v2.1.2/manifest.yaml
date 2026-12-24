@@ -1,0 +1,41 @@
+name: elasticsearch
+version: "v2.1.2"
+shortDescription: "CLI plugin for Hasura ndc-elasticsearch"
+homepage: https://hasura.io/connectors/elasticsearch
+hidden: true
+platforms:
+  - selector: darwin-arm64
+    uri: "https://github.com/hasura/ndc-elasticsearch/releases/download/v2.1.2/ndc-elasticsearch-cli-aarch64-apple-darwin"
+    sha256: "a40cb76334de30fd3db316399ffdecf7c702b077cb6d43236594e2c5159fb6bf"
+    bin: "hasura-elasticsearch"
+    files:
+      - from: "./ndc-elasticsearch-cli-aarch64-apple-darwin"
+        to: "hasura-elasticsearch"
+  - selector: linux-arm64
+    uri: "https://github.com/hasura/ndc-elasticsearch/releases/download/v2.1.2/ndc-elasticsearch-cli-aarch64-unknown-linux-musl"
+    sha256: "53078bdebaca936958ebf9d4aa80873d212ebceac0b38dc1947a0065857e0904"
+    bin: "hasura-elasticsearch"
+    files:
+      - from: "./ndc-elasticsearch-cli-aarch64-unknown-linux-musl"
+        to: "hasura-elasticsearch"
+  - selector: darwin-amd64
+    uri: "https://github.com/hasura/ndc-elasticsearch/releases/download/v2.1.2/ndc-elasticsearch-cli-x86_64-apple-darwin"
+    sha256: "1cf42fefefdd72eec98ae049b8085770dd54138821562a79b002b71557a7a4f4"
+    bin: "hasura-elasticsearch"
+    files:
+      - from: "./ndc-elasticsearch-cli-x86_64-apple-darwin"
+        to: "hasura-elasticsearch"
+  - selector: windows-amd64
+    uri: "https://github.com/hasura/ndc-elasticsearch/releases/download/v2.1.2/ndc-elasticsearch-cli-x86_64-pc-windows-msvc.exe"
+    sha256: "c77c988d484d2542ce8911d8f96f8aeb2135a23ad24a6aaed0db656a99b331c0"
+    bin: "hasura-elasticsearch.exe"
+    files:
+      - from: "./ndc-elasticsearch-cli-x86_64-pc-windows-msvc.exe"
+        to: "hasura-elasticsearch.exe"
+  - selector: linux-amd64
+    uri: "https://github.com/hasura/ndc-elasticsearch/releases/download/v2.1.2/ndc-elasticsearch-cli-x86_64-unknown-linux-musl"
+    sha256: "2c185091c09ebaade1eb647ccc919d6b6eaeab46d8eadf8ee89640ab4acf85aa"
+    bin: "hasura-elasticsearch"
+    files:
+      - from: "./ndc-elasticsearch-cli-x86_64-unknown-linux-musl"
+        to: "hasura-elasticsearch"
